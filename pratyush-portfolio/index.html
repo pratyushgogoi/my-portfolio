@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pratyush Protim Gogoi — ECE Student</title>
+  <meta name="description" content="Personal portfolio of Pratyush Protim Gogoi, Electronics and Communication Engineering (ECE) student at DUIET, Assam, India.">
+  <meta name="theme-color" content="#000000">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Slim sticky navigation -->
+  <header class="site-header" id="site-header">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#hero" aria-label="Pratyush Protim Gogoi home">
+        <span class="nav-dot" aria-hidden="true"></span>
+        <span>PRATYUSH</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-links"
+      >
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#interests">Interests</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. HERO (Full Screen) -->
+    <section class="hero" id="hero" aria-label="Introduction">
+      <div class="hero-content">
+        <h1 class="hero-name" id="hero-name" aria-label="PRATYUSH">
+          <span class="hero-letter" aria-hidden="true">P</span><span class="hero-letter" aria-hidden="true">R</span><span class="hero-letter" aria-hidden="true">A</span><span class="hero-letter" aria-hidden="true">T</span><span class="hero-letter" aria-hidden="true">Y</span><span class="hero-letter" aria-hidden="true">U</span><span class="hero-letter" aria-hidden="true">S</span><span class="hero-letter" aria-hidden="true">H</span>
+        </h1>
+        <p class="hero-subtitle" id="hero-subtitle">
+          Pratyush Protim Gogoi <span class="sep" aria-hidden="true">&middot;</span> ECE Student <span class="sep" aria-hidden="true">&middot;</span> DUIET, Assam
+        </p>
+      </div>
+
+      <div class="graph-stage" aria-label="Interactive knowledge map centered on Pratyush">
+        <canvas id="hero-graph-canvas" class="hero-graph-canvas" role="img" aria-label="Interactive node-link graph connecting Pratyush to Electronics, Arduino, Embedded Systems, Robotics, AI/ML, Python, C/C++, Web Dev, GitHub, and Gaming."></canvas>
+        <p class="graph-hint mono-label" aria-hidden="true">Hover to inspect &middot; Drag nodes to explore</p>
+      </div>
+
+      <a class="scroll-indicator" href="#about" aria-label="Scroll to About section">
+        <span class="scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- 2. ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="reveal">
+          <p class="section-label mono-label">01 / About</p>
+          <p class="about-statement">
+            I&#39;m passionate about technology, electronics, gaming, and exploring how things work. I&#39;m currently building my technical foundation and exploring different areas of engineering.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. STARFIELD WRAPPER (Education & Career + Technical Interests) -->
+    <div class="starfield-region" id="starfield-region">
+      <canvas id="starfield-canvas" class="starfield-canvas" aria-hidden="true"></canvas>
+      <div class="starfield-vignette" aria-hidden="true"></div>
+
+      <!-- 4. EDUCATION & CAREER -->
+      <section class="section education-section" id="education">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="section-label mono-label">02 / Education &amp; Career</p>
+            <h2 class="section-title">Academic Foundation</h2>
+          </div>
+
+          <div class="edu-grid">
+            <article class="glass-card edu-primary reveal">
+              <div class="edu-row">
+                <span class="mono-label muted-label">Branch</span>
+                <p class="edu-value">Electronics and Communication Engineering (ECE)</p>
+              </div>
+              <div class="card-divider" aria-hidden="true"></div>
+              <div class="edu-row">
+                <span class="mono-label muted-label">Institute</span>
+                <p class="edu-value">Dibrugarh University Institute of Engineering and Technology (DUIET), Assam, India</p>
+              </div>
+            </article>
+
+            <article class="glass-card edu-secondary reveal">
+              <span class="mono-label muted-label">Career Interests</span>
+              <ul class="tag-list" aria-label="Career interests">
+                <li>Embedded Systems</li>
+                <li>Robotics</li>
+                <li>Arduino</li>
+                <li>AI/ML</li>
+              </ul>
+            </article>
+
+            <article class="glass-card edu-secondary reveal">
+              <span class="mono-label muted-label">Current Priorities</span>
+              <ul class="priority-list">
+                <li>Developing practical skills</li>
+                <li>Finding internships</li>
+                <li>Preparing for placements</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. TECHNICAL INTERESTS -->
+      <section class="section interests-section" id="interests">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="section-label mono-label">03 / Technical Interests</p>
+            <h2 class="section-title">Areas of Focus</h2>
+          </div>
+
+          <div class="interests-grid">
+            <!-- 1. Arduino Uno & Microcontrollers -->
+            <article class="glass-card interest-card reveal">
+              <div class="interest-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="6" y="6" width="12" height="12" rx="2"></rect>
+                  <rect x="9.5" y="9.5" width="5" height="5" rx="0.8"></rect>
+                  <path d="M9 2v4M12 2v4M15 2v4M9 18v4M12 18v4M15 18v4M2 9h4M2 12h4M2 15h4M18 9h4M18 12h4M18 15h4"></path>
+                </svg>
+              </div>
+              <h3 class="interest-title">Arduino Uno &amp; Microcontrollers</h3>
+            </article>
+
+            <!-- 2. Embedded Systems & Electronics -->
+            <article class="glass-card interest-card reveal">
+              <div class="interest-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12h4l2-5 3 10 2.5-7 2 4H22"></path>
+                  <circle cx="5" cy="5" r="1.5"></circle>
+                  <circle cx="19" cy="19" r="1.5"></circle>
+                  <path d="M6.5 5H13l2.5 2.5M17.5 19H11l-2-2"></path>
+                </svg>
+              </div>
+              <h3 class="interest-title">Embedded Systems &amp; Electronics</h3>
+            </article>
+
+            <!-- 3. Robotics & Automation -->
+            <article class="glass-card interest-card reveal">
+              <div class="interest-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="5" y="8" width="14" height="11" rx="2.5"></rect>
+                  <circle cx="9.5" cy="13.5" r="1.3"></circle>
+                  <circle cx="14.5" cy="13.5" r="1.3"></circle>
+                  <path d="M12 8V4.5M12 4.5a1.25 1.25 0 1 0 0-2.5 1.25 1.25 0 0 0 0 2.5zM2 12.5h3M19 12.5h3M9 19v2M15 19v2"></path>
+                </svg>
+              </div>
+              <h3 class="interest-title">Robotics &amp; Automation</h3>
+            </article>
+
+            <!-- 4. Python & C/C++ -->
+            <article class="glass-card interest-card reveal">
+              <div class="interest-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M8 7l-5 5 5 5"></path>
+                  <path d="M16 7l5 5-5 5"></path>
+                  <path d="M13.5 5l-3 14"></path>
+                </svg>
+              </div>
+              <h3 class="interest-title">Python &amp; C/C++</h3>
+            </article>
+
+            <!-- 5. HTML/CSS/JavaScript -->
+            <article class="glass-card interest-card reveal">
+              <div class="interest-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                  <path d="M3 9h18"></path>
+                  <path d="M7 6.5h.01M10 6.5h.01"></path>
+                  <path d="M7.5 14l2 2-2 2M12 18h4.5"></path>
+                </svg>
+              </div>
+              <h3 class="interest-title">HTML/CSS/JavaScript</h3>
+            </article>
+
+            <!-- 6. AI & Machine Learning -->
+            <article class="glass-card interest-card reveal">
+              <div class="interest-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="5" cy="7" r="2"></circle>
+                  <circle cx="5" cy="17" r="2"></circle>
+                  <circle cx="12" cy="12" r="2.2"></circle>
+                  <circle cx="19" cy="7" r="2"></circle>
+                  <circle cx="19" cy="17" r="2"></circle>
+                  <path d="M6.8 8.1l3.4 2.6M6.8 15.9l3.4-2.6M13.8 10.7l3.4-2.6M13.8 13.3l3.4 2.6"></path>
+                </svg>
+              </div>
+              <h3 class="interest-title">AI &amp; Machine Learning</h3>
+            </article>
+
+            <!-- 7. GitHub & Web Development -->
+            <article class="glass-card interest-card reveal">
+              <div class="interest-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="6" cy="6" r="2.2"></circle>
+                  <circle cx="18" cy="8" r="2.2"></circle>
+                  <circle cx="6" cy="18" r="2.2"></circle>
+                  <path d="M6 8.2v7.6M18 10.2c0 4.2-3 5.8-9.8 7.1"></path>
+                </svg>
+              </div>
+              <h3 class="interest-title">GitHub &amp; Web Development</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- 6. PROJECTS -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="projects-header reveal">
+          <div>
+            <p class="section-label mono-label">04 / Projects</p>
+            <h2 class="section-title">Hands-On Work</h2>
+            <p class="projects-intro">
+              I&#39;m a beginner in practical electronics and enjoy learning through hands-on projects.
+            </p>
+          </div>
+        </div>
+
+        <div class="projects-toolbar reveal">
+          <div class="filter-tabs" id="project-filters" role="tablist" aria-label="Filter projects by category">
+            <span class="filter-indicator" id="filter-indicator" aria-hidden="true"></span>
+            <button class="filter-tab is-active" type="button" role="tab" aria-selected="true" data-filter="All">All</button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="Arduino">Arduino</button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="Electronics">Electronics</button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="DIY">DIY</button>
+            <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="Web">Web</button>
+          </div>
+
+          <div class="slider-controls">
+            <button class="arrow-btn" id="slider-prev" type="button" aria-label="Previous project">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15 18l-6-6 6-6"></path>
+              </svg>
+            </button>
+            <button class="arrow-btn" id="slider-next" type="button" aria-label="Next project">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 18l6-6-6-6"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full-bleed horizontal showcase viewport -->
+      <div class="showcase-viewport reveal" id="showcase-viewport" tabindex="0" aria-label="Projects horizontal slider. Drag, swipe, or use left and right arrow keys to browse.">
+        <div class="showcase-track" id="showcase-track"></div>
+      </div>
+
+      <div class="container">
+        <div class="showcase-footer reveal">
+          <div class="progress-bar" role="progressbar" aria-label="Projects slider progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="slider-progress-wrap">
+            <div class="progress-fill" id="slider-progress"></div>
+          </div>
+          <p class="slider-meta mono-label">
+            <span id="slider-counter">01 / 05</span>
+            <span class="sep" aria-hidden="true">&middot;</span>
+            <span class="hint-text">Drag to browse &middot; Click card for details</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <p class="section-label mono-label">05 / Contact</p>
+          <h2 class="contact-title">Let&#39;s Connect</h2>
+          <p class="contact-text">Open to internship opportunities.</p>
+
+          <p class="contact-email mono-label" id="contact-email">pratyushprotim@gmail.com</p>
+
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:pratyushprotim@gmail.com">
+              Email Me
+            </a>
+            <button class="btn btn-secondary" id="copy-email-btn" type="button" data-email="pratyushprotim@gmail.com">
+              <span id="copy-email-label">Copy Email</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="mono-label">Pratyush Protim Gogoi</span>
+      <span class="mono-label muted-label">ECE &middot; DUIET, Assam, India</span>
+    </div>
+  </footer>
+
+  <!-- Expanded Project Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog" id="modal-dialog">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Close project details">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"></path>
+        </svg>
+      </button>
+
+      <div class="modal-media">
+        <img id="modal-image" src="" alt="">
+        <div class="modal-media-fade" aria-hidden="true"></div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-meta">
+          <span class="mono-label muted-label" id="modal-index">01</span>
+          <div class="modal-tags" id="modal-tags"></div>
+        </div>
+
+        <h3 class="modal-title" id="modal-title"></h3>
+        <p class="modal-subtitle mono-label" id="modal-subtitle"></p>
+
+        <div class="modal-sections">
+          <section class="modal-block">
+            <h4 class="mono-label muted-label">Overview</h4>
+            <p id="modal-overview"></p>
+          </section>
+
+          <section class="modal-block">
+            <h4 class="mono-label muted-label">Tools &amp; Components</h4>
+            <ul class="modal-chip-list" id="modal-tools"></ul>
+          </section>
+
+          <section class="modal-block">
+            <h4 class="mono-label muted-label">What I&#39;m Exploring</h4>
+            <ul class="modal-list" id="modal-exploring"></ul>
+          </section>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Data & Scripts (plain scripts so it works via file:// as well as HTTP) -->
+  <script src="data/projects.js"></script>
+  <script src="js/hero-graph.js"></script>
+  <script src="js/starfield.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
