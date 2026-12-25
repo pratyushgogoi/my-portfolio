@@ -50,8 +50,11 @@
     <!-- 1. HERO (Full Screen) -->
     <section class="hero" id="hero" aria-label="Introduction">
       <div class="hero-content">
-        <h1 class="hero-name" id="hero-name" aria-label="PRATYUSH">
-          <span class="hero-letter" aria-hidden="true">P</span><span class="hero-letter" aria-hidden="true">R</span><span class="hero-letter" aria-hidden="true">A</span><span class="hero-letter" aria-hidden="true">T</span><span class="hero-letter" aria-hidden="true">Y</span><span class="hero-letter" aria-hidden="true">U</span><span class="hero-letter" aria-hidden="true">S</span><span class="hero-letter" aria-hidden="true">H</span>
+        <h1 class="hero-name" id="hero-name">
+          <span class="sr-only">PRATYUSH</span>
+          <span class="tech-text hero-tech-text" id="hero-tech-text" aria-hidden="true">
+            <canvas class="tech-text-canvas"></canvas>
+          </span>
         </h1>
         <p class="hero-subtitle" id="hero-subtitle">
           Pratyush Protim Gogoi <span class="sep" aria-hidden="true">&middot;</span> ECE Student <span class="sep" aria-hidden="true">&middot;</span> DUIET, Assam
@@ -364,6 +367,7 @@
 
   <!-- Data & Scripts (plain scripts so it works via file:// as well as HTTP) -->
   <script src="data/projects.js"></script>
+  <script src="js/tech-text.js"></script>
   <script src="js/hero-graph.js"></script>
   <script src="js/starfield.js"></script>
   <script src="js/projects.js"></script>
