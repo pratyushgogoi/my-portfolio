@@ -1,6 +1,6 @@
 /* ==========================================================================
    Main UI Interactions
-   - Hero staggered letter-by-letter blurred-to-sharp reveal
+   - Hero subtitle and graph fade-in reveal
    - Slim sticky header & mobile menu
    - Active navigation link highlighting
    - Section scroll fade-in reveal
@@ -12,36 +12,24 @@
 
   const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  // 1. Hero staggered reveal sequence
+  // 1. Hero reveal sequence
   function initHeroReveal() {
-    const letters = Array.from(document.querySelectorAll("#hero-name .hero-letter"));
     const subtitle = document.getElementById("hero-subtitle");
     const graphStage = document.querySelector(".graph-stage");
 
     if (prefersReduced) {
-      letters.forEach((el) => el.classList.add("is-revealed"));
       if (subtitle) subtitle.classList.add("is-revealed");
       if (graphStage) graphStage.classList.add("is-revealed");
       return;
     }
 
-    const startDelay = 140;
-    const step = 88;
-
-    letters.forEach((letter, idx) => {
-      setTimeout(() => {
-        letter.classList.add("is-revealed");
-      }, startDelay + idx * step);
-    });
-
-    const subtitleDelay = startDelay + letters.length * step + 180;
     setTimeout(() => {
       if (subtitle) subtitle.classList.add("is-revealed");
-    }, subtitleDelay);
+    }, 180);
 
     setTimeout(() => {
       if (graphStage) graphStage.classList.add("is-revealed");
-    }, subtitleDelay + 240);
+    }, 420);
   }
 
   // 2. Sticky header state + mobile navigation toggle
